@@ -1,5 +1,8 @@
 # Übergabe für die nächste Codex-Sitzung
 
+Das Website-Spiel ist vorerst abgeschlossen. Die freigegebene Fassung läuft unter
+`/` und `/evolution`. Der frühere Spielstand ist unter `/playtest` erreichbar.
+
 ## Aktuelle Ausbaustufe — 28. September 2026
 
 br1dge hat nach der Konzeptbesprechung eine selbstständig ausgearbeitete,
